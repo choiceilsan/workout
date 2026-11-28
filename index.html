@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#fff6ec">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>MY WORKOUT · 운동 체크</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <style>
 :root{
   --bg:#fff6ec; --card:#ffffff; --card2:#fff0e0; --line:#f3e0cc;
@@ -711,5 +714,6 @@ let tt;function toast(m){const t=$('toast');t.textContent=m;t.classList.add('on'
 
 renderToday();
 </script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}</script>
 </body>
 </html>
